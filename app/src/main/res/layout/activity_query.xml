@@ -1,0 +1,204 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/library_background"
+    android:padding="20dp">
+
+    <!-- Header Section -->
+    <LinearLayout
+        android:id="@+id/header_section"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <TextView
+            android:id="@+id/query_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="阅书馆 · 图书查询"
+            android:textSize="26sp"
+            android:textStyle="bold"
+            android:textColor="@color/library_primary_dark"
+            android:fontFamily="serif"
+            android:letterSpacing="0.05" />
+
+        <View
+            android:layout_width="60dp"
+            android:layout_height="3dp"
+            android:background="@color/library_accent"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="24dp"/>
+    </LinearLayout>
+
+
+    <!-- Search Input Area -->
+    <LinearLayout
+        android:id="@+id/search_bar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        app:layout_constraintTop_toBottomOf="@id/header_section"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <EditText
+            android:id="@+id/et_search_query"
+            android:layout_width="0dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:background="@drawable/bg_search_input"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:hint="输入书名、作者或 ISBN"
+            android:textSize="14sp"
+            android:textColor="@color/library_text_primary"
+            android:textColorHint="@color/library_text_secondary"
+            android:inputType="text"
+            android:maxLines="1" />
+
+        <Button
+            android:id="@+id/btn_search"
+            android:layout_width="wrap_content"
+            android:layout_height="50dp"
+            android:text="查询"
+            android:textStyle="bold"
+            android:textColor="@color/white"
+            android:background="@drawable/bg_library_button"
+            android:layout_marginStart="12dp"
+            android:paddingStart="24dp"
+            android:paddingEnd="24dp" />
+    </LinearLayout>
+
+    <!-- Scan Button -->
+    <Button
+        android:id="@+id/btn_scan_cover"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="📸 扫描封面识别"
+        android:textSize="14sp"
+        android:textColor="@color/library_primary"
+        android:background="?android:attr/selectableItemBackground"
+        android:drawablePadding="8dp"
+        android:textAllCaps="false"
+        android:layout_marginTop="16dp"
+        android:gravity="center"
+        app:layout_constraintTop_toBottomOf="@id/search_bar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <!-- Result Card (Initially Hidden) -->
+    <ScrollView
+        android:id="@+id/result_container"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:layout_marginTop="24dp"
+        android:visibility="gone"
+        app:layout_constraintTop_toBottomOf="@id/btn_scan_cover"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_library_card"
+            android:elevation="4dp"
+            android:padding="20dp">
+
+            <ImageView
+                android:id="@+id/iv_book_cover"
+                android:layout_width="140dp"
+                android:layout_height="200dp"
+                android:background="#F0F0F0"
+                android:layout_gravity="center_horizontal"
+                android:scaleType="centerCrop"
+                android:src="@drawable/ic_launcher_foreground"
+                android:contentDescription="Book Cover" />
+
+            <TextView
+                android:id="@+id/tv_book_title"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="书名"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                android:textColor="@color/library_primary_dark"
+                android:gravity="center"
+                android:layout_marginTop="16dp"
+                android:fontFamily="serif" />
+
+            <TextView
+                android:id="@+id/tv_book_author"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="作者"
+                android:gravity="center"
+                android:textSize="16sp"
+                android:textColor="@color/library_text_secondary"
+                android:layout_marginTop="4dp" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginTop="16dp"
+                android:layout_marginBottom="16dp" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <TextView
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"
+                     android:text="简介："
+                     android:textStyle="bold"
+                     android:textColor="@color/library_text_primary"/>
+
+                <TextView
+                    android:id="@+id/tv_book_desc"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="暂无简介"
+                    android:textColor="@color/library_text_secondary"
+                    android:lineSpacingExtra="4dp" />
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:layout_marginTop="12dp"
+                android:background="#E0F2F1"
+                android:padding="12dp"
+                android:gravity="center_vertical">
+                <!-- E0F2F1 is a very light teal/green bg matching accent -->
+
+                <TextView
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"
+                     android:text="📍 馆藏位置："
+                     android:textStyle="bold"
+                     android:textColor="@color/library_accent"/>
+
+                <TextView
+                    android:id="@+id/tv_book_location"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="--"
+                    android:textColor="@color/library_accent"
+                    android:textStyle="bold"
+                    android:textSize="16sp"/>
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

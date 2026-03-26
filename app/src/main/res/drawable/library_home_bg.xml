@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base background color (Cream/Paper) -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#F5F1E8" />
+        </shape>
+    </item>
+
+    <!-- Top gradient for depth -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:startColor="#EDE7DA"
+                android:endColor="#00000000"
+                android:angle="270"
+                android:type="linear" />
+            <size android:height="200dp" />
+        </shape>
+    </item>
+
+    <!-- Subtle pattern effect (simulated with lines) - optional complexity,
+         lets keep it simple and clean for now -->
+</layer-list>
+

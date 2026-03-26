@@ -1,0 +1,266 @@
+{
+  "image_size": {
+    "width": 1740,
+    "height": 605
+  },
+  "plan_bbox": {
+    "x": 29,
+    "y": 32,
+    "width": 1686,
+    "height": 536
+  },
+  "zone_bbox_local": {
+    "x": 400,
+    "y": 203,
+    "width": 443,
+    "height": 117
+  },
+  "zone_bbox_image": {
+    "x": 429,
+    "y": 235,
+    "width": 443,
+    "height": 117
+  },
+  "shelves": [
+    {
+      "id": "1_A",
+      "orientation": "island",
+      "bbox_local": {
+        "x": 465,
+        "y": 239,
+        "width": 42,
+        "height": 42
+      },
+      "bbox_image": {
+        "x": 494,
+        "y": 271,
+        "width": 42,
+        "height": 42
+      },
+      "center_local": {
+        "x": 486,
+        "y": 260
+      },
+      "center_image": {
+        "x": 515,
+        "y": 292
+      },
+      "access_points_local": [
+        {
+          "x": 486,
+          "y": 215
+        },
+        {
+          "x": 531,
+          "y": 260
+        },
+        {
+          "x": 486,
+          "y": 305
+        },
+        {
+          "x": 441,
+          "y": 260
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 515,
+          "y": 247
+        },
+        {
+          "x": 560,
+          "y": 292
+        },
+        {
+          "x": 515,
+          "y": 337
+        },
+        {
+          "x": 470,
+          "y": 292
+        }
+      ]
+    },
+    {
+      "id": "1_B",
+      "orientation": "island",
+      "bbox_local": {
+        "x": 553,
+        "y": 243,
+        "width": 36,
+        "height": 36
+      },
+      "bbox_image": {
+        "x": 582,
+        "y": 275,
+        "width": 36,
+        "height": 36
+      },
+      "center_local": {
+        "x": 571,
+        "y": 261
+      },
+      "center_image": {
+        "x": 600,
+        "y": 293
+      },
+      "access_points_local": [
+        {
+          "x": 571,
+          "y": 219
+        },
+        {
+          "x": 613,
+          "y": 261
+        },
+        {
+          "x": 571,
+          "y": 303
+        },
+        {
+          "x": 529,
+          "y": 261
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 600,
+          "y": 251
+        },
+        {
+          "x": 642,
+          "y": 293
+        },
+        {
+          "x": 600,
+          "y": 335
+        },
+        {
+          "x": 558,
+          "y": 293
+        }
+      ]
+    },
+    {
+      "id": "1_C",
+      "orientation": "island",
+      "bbox_local": {
+        "x": 641,
+        "y": 240,
+        "width": 42,
+        "height": 42
+      },
+      "bbox_image": {
+        "x": 670,
+        "y": 272,
+        "width": 42,
+        "height": 42
+      },
+      "center_local": {
+        "x": 662,
+        "y": 261
+      },
+      "center_image": {
+        "x": 691,
+        "y": 293
+      },
+      "access_points_local": [
+        {
+          "x": 662,
+          "y": 216
+        },
+        {
+          "x": 707,
+          "y": 261
+        },
+        {
+          "x": 662,
+          "y": 306
+        },
+        {
+          "x": 617,
+          "y": 261
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 691,
+          "y": 248
+        },
+        {
+          "x": 736,
+          "y": 293
+        },
+        {
+          "x": 691,
+          "y": 338
+        },
+        {
+          "x": 646,
+          "y": 293
+        }
+      ]
+    },
+    {
+      "id": "1_D",
+      "orientation": "island",
+      "bbox_local": {
+        "x": 733,
+        "y": 241,
+        "width": 40,
+        "height": 40
+      },
+      "bbox_image": {
+        "x": 762,
+        "y": 273,
+        "width": 40,
+        "height": 40
+      },
+      "center_local": {
+        "x": 753,
+        "y": 261
+      },
+      "center_image": {
+        "x": 782,
+        "y": 293
+      },
+      "access_points_local": [
+        {
+          "x": 753,
+          "y": 217
+        },
+        {
+          "x": 797,
+          "y": 261
+        },
+        {
+          "x": 753,
+          "y": 305
+        },
+        {
+          "x": 709,
+          "y": 261
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 782,
+          "y": 249
+        },
+        {
+          "x": 826,
+          "y": 293
+        },
+        {
+          "x": 782,
+          "y": 337
+        },
+        {
+          "x": 738,
+          "y": 293
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">BookStore</string>
+    <string name="path_planning_failed">无法规划路径</string>
+    <string name="path_found_with_shelf">已为您规划到《%1$s》的路径 (书架 %2$s)</string>
+    <string name="book_maybe_on_floor">目标书籍可能在 %1$d 楼。请前往 %1$d 楼。</string>
+    <string name="location_not_found">未找到书本位置</string>
+    <string name="path_found_estimated">已为您规划到 %1$s 的路径 (推测位置)</string>
+    <string name="search_hint">输入书名搜索</string>
+    <string name="search_button">搜索</string>
+    <string name="scan_location">定位</string>
+    <string name="sample_text">请输入书名进行搜索</string>
+    <string name="floor_1">一楼</string>
+    <string name="floor_2">二楼</string>
+    <string name="book_on_other_floor">《%1$s》在 %2$d 楼 (书架 %3$s)。请前往 %2$d 楼。</string>
+    <string name="manual_location_update">当前位置已手动更新: (%.2f, %.2f) @ %d楼</string>
+    <string name="default_location">默认定位：一楼大厅入口</string>
+    <string name="scan_success">定位成功：一楼大厅入口</string>
+    <string name="please_input_book_name">请输入书名进行搜索</string>
+</resources>
+

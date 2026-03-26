@@ -1,0 +1,764 @@
+{
+  "image_size": {
+    "width": 1726,
+    "height": 746
+  },
+  "plan_bbox": {
+    "x": 93,
+    "y": 58,
+    "width": 1591,
+    "height": 572
+  },
+  "zones": [
+    {
+      "id": "top_zone",
+      "bbox_local": {
+        "x": 372,
+        "y": 156,
+        "width": 745,
+        "height": 92
+      },
+      "bbox_image": {
+        "x": 465,
+        "y": 214,
+        "width": 745,
+        "height": 92
+      }
+    },
+    {
+      "id": "bottom_zone",
+      "bbox_local": {
+        "x": 755,
+        "y": 312,
+        "width": 715,
+        "height": 186
+      },
+      "bbox_image": {
+        "x": 848,
+        "y": 370,
+        "width": 715,
+        "height": 186
+      }
+    }
+  ],
+  "shelves": [
+    {
+      "id": "h_shelf_01",
+      "zone_id": "top_zone",
+      "orientation": "horizontal",
+      "bbox_local": {
+        "x": 420,
+        "y": 196,
+        "width": 149,
+        "height": 14
+      },
+      "bbox_image": {
+        "x": 513,
+        "y": 254,
+        "width": 149,
+        "height": 14
+      },
+      "center_local": {
+        "x": 494,
+        "y": 203
+      },
+      "center_image": {
+        "x": 587,
+        "y": 261
+      },
+      "access_points_local": [
+        {
+          "x": 494,
+          "y": 180
+        },
+        {
+          "x": 494,
+          "y": 226
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 587,
+          "y": 238
+        },
+        {
+          "x": 587,
+          "y": 284
+        }
+      ]
+    },
+    {
+      "id": "h_shelf_02",
+      "zone_id": "top_zone",
+      "orientation": "horizontal",
+      "bbox_local": {
+        "x": 731,
+        "y": 196,
+        "width": 149,
+        "height": 14
+      },
+      "bbox_image": {
+        "x": 824,
+        "y": 254,
+        "width": 149,
+        "height": 14
+      },
+      "center_local": {
+        "x": 805,
+        "y": 203
+      },
+      "center_image": {
+        "x": 898,
+        "y": 261
+      },
+      "access_points_local": [
+        {
+          "x": 805,
+          "y": 180
+        },
+        {
+          "x": 805,
+          "y": 226
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 898,
+          "y": 238
+        },
+        {
+          "x": 898,
+          "y": 284
+        }
+      ]
+    },
+    {
+      "id": "h_shelf_03",
+      "zone_id": "top_zone",
+      "orientation": "horizontal",
+      "bbox_local": {
+        "x": 972,
+        "y": 196,
+        "width": 138,
+        "height": 14
+      },
+      "bbox_image": {
+        "x": 1065,
+        "y": 254,
+        "width": 138,
+        "height": 14
+      },
+      "center_local": {
+        "x": 1041,
+        "y": 203
+      },
+      "center_image": {
+        "x": 1134,
+        "y": 261
+      },
+      "access_points_local": [
+        {
+          "x": 1041,
+          "y": 180
+        },
+        {
+          "x": 1041,
+          "y": 226
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 1134,
+          "y": 238
+        },
+        {
+          "x": 1134,
+          "y": 284
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_01",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 777,
+        "y": 331,
+        "width": 24,
+        "height": 158
+      },
+      "bbox_image": {
+        "x": 870,
+        "y": 389,
+        "width": 24,
+        "height": 158
+      },
+      "center_local": {
+        "x": 789,
+        "y": 410
+      },
+      "center_image": {
+        "x": 882,
+        "y": 468
+      },
+      "access_points_local": [
+        {
+          "x": 761,
+          "y": 410
+        },
+        {
+          "x": 817,
+          "y": 410
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 854,
+          "y": 468
+        },
+        {
+          "x": 910,
+          "y": 468
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_02",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 836,
+        "y": 331,
+        "width": 24,
+        "height": 150
+      },
+      "bbox_image": {
+        "x": 929,
+        "y": 389,
+        "width": 24,
+        "height": 150
+      },
+      "center_local": {
+        "x": 848,
+        "y": 406
+      },
+      "center_image": {
+        "x": 941,
+        "y": 464
+      },
+      "access_points_local": [
+        {
+          "x": 820,
+          "y": 406
+        },
+        {
+          "x": 876,
+          "y": 406
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 913,
+          "y": 464
+        },
+        {
+          "x": 969,
+          "y": 464
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_03",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 896,
+        "y": 331,
+        "width": 24,
+        "height": 143
+      },
+      "bbox_image": {
+        "x": 989,
+        "y": 389,
+        "width": 24,
+        "height": 143
+      },
+      "center_local": {
+        "x": 908,
+        "y": 402
+      },
+      "center_image": {
+        "x": 1001,
+        "y": 460
+      },
+      "access_points_local": [
+        {
+          "x": 880,
+          "y": 402
+        },
+        {
+          "x": 936,
+          "y": 402
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 973,
+          "y": 460
+        },
+        {
+          "x": 1029,
+          "y": 460
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_04",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 955,
+        "y": 331,
+        "width": 24,
+        "height": 135
+      },
+      "bbox_image": {
+        "x": 1048,
+        "y": 389,
+        "width": 24,
+        "height": 135
+      },
+      "center_local": {
+        "x": 967,
+        "y": 398
+      },
+      "center_image": {
+        "x": 1060,
+        "y": 456
+      },
+      "access_points_local": [
+        {
+          "x": 939,
+          "y": 398
+        },
+        {
+          "x": 995,
+          "y": 398
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 1032,
+          "y": 456
+        },
+        {
+          "x": 1088,
+          "y": 456
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_05",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 1014,
+        "y": 331,
+        "width": 24,
+        "height": 128
+      },
+      "bbox_image": {
+        "x": 1107,
+        "y": 389,
+        "width": 24,
+        "height": 128
+      },
+      "center_local": {
+        "x": 1026,
+        "y": 395
+      },
+      "center_image": {
+        "x": 1119,
+        "y": 453
+      },
+      "access_points_local": [
+        {
+          "x": 998,
+          "y": 395
+        },
+        {
+          "x": 1054,
+          "y": 395
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 1091,
+          "y": 453
+        },
+        {
+          "x": 1147,
+          "y": 453
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_06",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 1074,
+        "y": 331,
+        "width": 24,
+        "height": 120
+      },
+      "bbox_image": {
+        "x": 1167,
+        "y": 389,
+        "width": 24,
+        "height": 120
+      },
+      "center_local": {
+        "x": 1086,
+        "y": 391
+      },
+      "center_image": {
+        "x": 1179,
+        "y": 449
+      },
+      "access_points_local": [
+        {
+          "x": 1058,
+          "y": 391
+        },
+        {
+          "x": 1114,
+          "y": 391
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 1151,
+          "y": 449
+        },
+        {
+          "x": 1207,
+          "y": 449
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_07",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 1134,
+        "y": 369,
+        "width": 24,
+        "height": 121
+      },
+      "bbox_image": {
+        "x": 1227,
+        "y": 427,
+        "width": 24,
+        "height": 121
+      },
+      "center_local": {
+        "x": 1146,
+        "y": 429
+      },
+      "center_image": {
+        "x": 1239,
+        "y": 487
+      },
+      "access_points_local": [
+        {
+          "x": 1118,
+          "y": 429
+        },
+        {
+          "x": 1174,
+          "y": 429
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 1211,
+          "y": 487
+        },
+        {
+          "x": 1267,
+          "y": 487
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_08",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 1193,
+        "y": 362,
+        "width": 24,
+        "height": 128
+      },
+      "bbox_image": {
+        "x": 1286,
+        "y": 420,
+        "width": 24,
+        "height": 128
+      },
+      "center_local": {
+        "x": 1205,
+        "y": 426
+      },
+      "center_image": {
+        "x": 1298,
+        "y": 484
+      },
+      "access_points_local": [
+        {
+          "x": 1177,
+          "y": 426
+        },
+        {
+          "x": 1233,
+          "y": 426
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 1270,
+          "y": 484
+        },
+        {
+          "x": 1326,
+          "y": 484
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_09",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 1253,
+        "y": 354,
+        "width": 24,
+        "height": 136
+      },
+      "bbox_image": {
+        "x": 1346,
+        "y": 412,
+        "width": 24,
+        "height": 136
+      },
+      "center_local": {
+        "x": 1265,
+        "y": 422
+      },
+      "center_image": {
+        "x": 1358,
+        "y": 480
+      },
+      "access_points_local": [
+        {
+          "x": 1237,
+          "y": 422
+        },
+        {
+          "x": 1293,
+          "y": 422
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 1330,
+          "y": 480
+        },
+        {
+          "x": 1386,
+          "y": 480
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_10",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 1312,
+        "y": 347,
+        "width": 24,
+        "height": 143
+      },
+      "bbox_image": {
+        "x": 1405,
+        "y": 405,
+        "width": 24,
+        "height": 143
+      },
+      "center_local": {
+        "x": 1324,
+        "y": 418
+      },
+      "center_image": {
+        "x": 1417,
+        "y": 476
+      },
+      "access_points_local": [
+        {
+          "x": 1296,
+          "y": 418
+        },
+        {
+          "x": 1352,
+          "y": 418
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 1389,
+          "y": 476
+        },
+        {
+          "x": 1445,
+          "y": 476
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_11",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 1371,
+        "y": 339,
+        "width": 24,
+        "height": 151
+      },
+      "bbox_image": {
+        "x": 1464,
+        "y": 397,
+        "width": 24,
+        "height": 151
+      },
+      "center_local": {
+        "x": 1383,
+        "y": 414
+      },
+      "center_image": {
+        "x": 1476,
+        "y": 472
+      },
+      "access_points_local": [
+        {
+          "x": 1355,
+          "y": 414
+        },
+        {
+          "x": 1411,
+          "y": 414
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 1448,
+          "y": 472
+        },
+        {
+          "x": 1504,
+          "y": 472
+        }
+      ]
+    },
+    {
+      "id": "v_shelf_12",
+      "zone_id": "bottom_zone",
+      "orientation": "vertical",
+      "bbox_local": {
+        "x": 1431,
+        "y": 332,
+        "width": 24,
+        "height": 158
+      },
+      "bbox_image": {
+        "x": 1524,
+        "y": 390,
+        "width": 24,
+        "height": 158
+      },
+      "center_local": {
+        "x": 1443,
+        "y": 411
+      },
+      "center_image": {
+        "x": 1536,
+        "y": 469
+      },
+      "access_points_local": [
+        {
+          "x": 1415,
+          "y": 411
+        },
+        {
+          "x": 1471,
+          "y": 411
+        }
+      ],
+      "access_points_image": [
+        {
+          "x": 1508,
+          "y": 469
+        },
+        {
+          "x": 1564,
+          "y": 469
+        }
+      ]
+    }
+  ],
+  "sample_route": {
+    "start_image": {
+      "x": 930,
+      "y": 430
+    },
+    "shelf_id": "v_shelf_12",
+    "route_local": [
+      {
+        "x": 826,
+        "y": 386
+      },
+      {
+        "x": 826,
+        "y": 322
+      },
+      {
+        "x": 1402,
+        "y": 326
+      },
+      {
+        "x": 1414,
+        "y": 410
+      }
+    ],
+    "route_image": [
+      {
+        "x": 919,
+        "y": 444
+      },
+      {
+        "x": 919,
+        "y": 380
+      },
+      {
+        "x": 1495,
+        "y": 384
+      },
+      {
+        "x": 1507,
+        "y": 468
+      }
+    ]
+  }
+}
